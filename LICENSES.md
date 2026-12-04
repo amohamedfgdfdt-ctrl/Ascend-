@@ -14,10 +14,10 @@ OFL 1.1: https://openfontlicense.org
 
 All original artwork hand-authored as SVG in this project (`src/ui/logo.js`, `src/ui/icons.js`) for the ASCEND project owner. No stock or AI-generated imagery. The project owner holds all rights.
 
-## Exercise media (Phase 2, not yet present)
+## Exercise and food data
 
-When the exercise library ships, every image/video will come from a clearly licensed free source (e.g. CC0/CC-BY with attribution, or the source's explicit free-use license). Each asset will be listed here with source URL, license, and author. No media without a verifiable license will ship.
+The exercise library (48 exercises) and the food list (68 foods) are written for ASCEND. There are no images, videos or third-party datasets in them, so there are no media licenses to attribute. Nutrition values are approximate reference values, not lab data.
 
 ## Code dependencies
 
-Runtime: idb (ISC), @capacitor/core + plugins (MIT), @fontsource packages (MIT/OFL). Dev-only: Vite (MIT), puppeteer-core (Apache-2.0), Capacitor CLI (MIT). Full texts in `node_modules/*/LICENSE`.
+Runtime: idb (ISC), @capacitor/core + plugins incl. local-notifications (MIT), @fontsource packages (MIT/OFL). Dev-only: Vite (MIT), puppeteer-core (Apache-2.0), Capacitor CLI (MIT). Full texts in `node_modules/*/LICENSE`.

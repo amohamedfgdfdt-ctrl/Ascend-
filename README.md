@@ -2,11 +2,11 @@
 
 Reach Your Next Level.
 
-AI-powered fitness, workout and nutrition platform. Phase 1 delivers the core application shell and user profiles, packaged as a mobile-first web app (PWA) and a native Android APK (Capacitor wrapper).
+Fitness, workout and nutrition tracker that works fully on the phone, offline. Packaged as a mobile-first web app (PWA) and a native Android APK (Capacitor wrapper). Cloud sync, accounts and server AI were left out on purpose. The analyzer and assistant are rule-based and labeled as such.
 
 ## Status
 
-Phase 1 of 9 complete. See `docs/phase-1-status.md` for what is tested and what is not, and `docs/architecture-plan.md` for the full roadmap.
+Version 1.0.0: phases 1 to 9 built in their local-only form. See `docs/phases-2-9-status.md` for what was built, what was removed, what is tested and what is not. Phase 1 notes: `docs/phase-1-status.md`.
 
 ## Stack
 
